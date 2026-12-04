@@ -8,7 +8,7 @@
 		</sizelimits>
 	</windowclass>
 
-	<windowclass name="npc_trap_countermeasurelistitem" merge="join">
+	<windowclass name="npc_trap_listitem" merge="join">
 		<sheetdata>
 			<label_listitem_left name="diamond_label">
 				<color>#FFF0CA</color>
