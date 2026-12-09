@@ -486,6 +486,10 @@
 	<icon name="record_intact" file="graphics/pngs/record_intact.png" />
 	<icon name="record_dirty" file="graphics/pngs/record_dirty.png" />
 
+	<!-- Stories -->
+	<icon name="button_add_story_advanced" file="graphics/pngs/button_add_story_advanced.png" />
+	<icon name="button_add_story_advanced_down" file="graphics/pngs/button_add_story_advanced_down.png" />
+
 	<!-- Tables -->
 	<icon name="button_add_table_guided" file="graphics/pngs/button_add_table_guided.png" />
 	<icon name="button_add_table_guided_down" file="graphics/pngs/button_add_table_guided_down.png" />

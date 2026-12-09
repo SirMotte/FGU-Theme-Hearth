@@ -1,3 +1,12 @@
+[COLOR=#FF8C00][SIZE=4][B]Update to v2.9.64 - Torchbearer[/B][/SIZE][/COLOR]
+
+[COLOR="#FF0000"][B]Changelog[/B][/COLOR]
+[LIST]
+[*] Advanced Story & Reference Manual Builder Dark Mode: Themed button_ref_block_add_base using Hearth's dark buttonup frame, registered StoryManager.setBlockButtonIconColor(ColorManager.COLOR_SECONDARY_FOREGROUND) so block-add icons render in #DDDDDD instead of black, and added Hearth-styled button_add_story_advanced and button_add_story_advanced_down (20x20) icons.
+[*] Warm-Amber Focus Highlight (fieldfocusplus): Mapped fieldfocusplus to Hearth's warm-amber fieldfocus frame so CoreRPG and PFRPG2 number/XP list fields no longer fall back to CoreRPG's cyan highlight.
+[*] 4E NPC Trap Merge & Author Refactor: Fixed 4E npc_trap_listitem merge target (rulesets/dnd4e_compilation.xml), modernized Author extension override to DB.* package APIs, and dropped legacy onHotkeyDrop fallback.
+[/LIST]
+
 [COLOR=#FF8C00][SIZE=4][B]Update to v2.9.63 - Torchbearer[/B][/SIZE][/COLOR]
 
 [COLOR="#FF0000"][B]Changelog[/B][/COLOR]

@@ -132,6 +132,10 @@
 		<bitmap file="graphics/pngs/fieldfocus.png" />
 		<offset>12,12,12,12</offset>
 	</framedef>
+	<framedef name="fieldfocusplus">
+		<bitmap file="graphics/pngs/fieldfocus.png" />
+		<offset>12,12,12,12</offset>
+	</framedef>
 
 	<!-- Controls -->
 	<framedef name="metalplate">
@@ -192,6 +196,10 @@
 	</framedef>
 	<framedef name="buttondisabled">
 		<bitmap file="graphics/pngs/buttondisabled.png" />
+		<offset>8,8,8,8</offset>
+	</framedef>
+	<framedef name="button_ref_block_add_base">
+		<bitmap file="graphics/pngs/buttonup.png" />
 		<offset>8,8,8,8</offset>
 	</framedef>
 

@@ -18,6 +18,7 @@ globals = {
     "MNMStats",
     "OptionsManager",
     "Session",
+    "StoryManager",
     "StringManager",
     "ThemeManager",
     "User",

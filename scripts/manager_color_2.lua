@@ -113,6 +113,10 @@ function onInit()
 	ColorManager.setButtonIconColor(ColorManager.COLOR_SECONDARY_FOREGROUND);
 	ColorManager.setButtonTextColor(ColorManager.COLOR_SECONDARY_FOREGROUND);
 
+	if StoryManager and StoryManager.setBlockButtonIconColor then
+		StoryManager.setBlockButtonIconColor(ColorManager.COLOR_SECONDARY_FOREGROUND);
+	end
+
 	if not Bartender and Interface.addKeyedEventHandler then
 		Interface.addKeyedEventHandler("onHotkeyDrop", "", onHotkeyDrop);
 	end
