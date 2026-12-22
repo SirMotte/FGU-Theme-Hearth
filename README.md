@@ -1,7 +1,7 @@
 # Sir Motte's Magnificent Darkness - Hearth Edition
 
-Current Version: 2.9.63 - Torchbearer  
-Release Date: November 26, 2026 - [Latest Changelog](https://www.fantasygrounds.com/forums/showthread.php?58034-Theme-SirMottes-Magnificent-Darkness&p=705296#post705296)
+Current Version: 2.9.65 - Torchbearer  
+Release Date: December 22, 2026 - [Latest Changelog](https://www.fantasygrounds.com/forums/showthread.php?58034-Theme-SirMottes-Magnificent-Darkness&p=705296#post705296)
 
 Original author: Sir Motte  
 Maintainer: Justin Freitas
@@ -105,6 +105,7 @@ Sir Motte
 - 2.9.62 - Torchbearer - Overhaul all 8 CoreRPG Combat Tracker effect toggle pill icons (END, TURN, STRT, ENDN, RSTS, RSTL, SELF) with 1px gold/metallic bezels, crisp white pixel typography, and semantic color coding; add themed dark-mode icon for CoreRPG's new initiative-source toggle (button_toggle_source / SRC).
 - 2.9.63 - Torchbearer - Add Hearth-styled Manual Rolls Faux Roll button (button_dialog_fauxroll / _down) and all 12 Daggerheart action roll icon pairs (dh_button_action_*); promote ct_subgroupbox globally (deduplicating 2E/5E/OSE/OSE2 and theming Savage Worlds Mass Battles); prune orphaned manualroll_entry frame and PNG.
 - 2.9.64 - Torchbearer - Theme Advanced Story / Reference Manual Builder block-add buttons (button_ref_block_add_base + StoryManager.setBlockButtonIconColor) and add Hearth-styled button_add_story_advanced / _down icons; map fieldfocusplus to Hearth's warm-amber fieldfocus frame; fix 4E npc_trap_listitem merge target and modernize Author override to DB.* APIs.
+- 2.9.65 - Torchbearer - Add Hearth-toned field_dice_empty icon (#FFF0CA, ~30% opacity) in graphics_icons.xml for legible empty dice placeholders over dark fields (FGU v5.1.16+ CoreRPG/OSE compatibility).
 
 ## Credits
 

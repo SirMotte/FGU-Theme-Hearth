@@ -1,3 +1,10 @@
+[COLOR=#FF8C00][SIZE=4][B]Update to v2.9.65 - Torchbearer[/B][/SIZE][/COLOR]
+
+[COLOR="#FF0000"][B]Changelog[/B][/COLOR]
+[LIST]
+[*] Empty Dice Field Placeholder Contrast (FGU v5.1.16+): Added a Hearth-toned 49x16 field_dice_empty icon (#FFF0CA at ~30% opacity) preserving the stock CoreRPG dice-placeholder silhouette and registered it in graphics_icons.xml so empty basicdice fields are clearly legible over dark fielddark backgrounds across CoreRPG, OSE, and derived rulesets.
+[/LIST]
+
 [COLOR=#FF8C00][SIZE=4][B]Update to v2.9.64 - Torchbearer[/B][/SIZE][/COLOR]
 
 [COLOR="#FF0000"][B]Changelog[/B][/COLOR]
