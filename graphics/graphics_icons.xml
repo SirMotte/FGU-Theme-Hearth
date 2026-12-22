@@ -237,6 +237,7 @@
    	<icon name="button_toolbar_link" file="graphics/pngs/button_link.png" />
 	<icon name="button_link_down" file="graphics/pngs/button_link_down.png" />
 	<icon name="button_link_empty" file="graphics/pngs/button_link_empty.png" />
+	<icon name="field_dice_empty" file="graphics/pngs/field_dice_empty.png" />
 	<icon name="button_link_share" file="graphics/pngs/button_link_share.png" />
 	<icon name="button_link_share_down" file="graphics/pngs/button_link_share_down.png" />
 	<icon name="button_dialog_cancel" file="graphics/pngs/button_dialog_cancel.png" />
